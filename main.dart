@@ -200,11 +200,11 @@ class HomeScreen extends StatelessWidget {
 
 List images = [
   "https://static.zara.net/assets/public/344b/2275/29f445128b3e/9fbd55cd47b8/1689697778964/1689697778964.jpg?ts=1694006977820&w=404",
-  "https://images.unsplash.com/photo-1520975912253-1f5c2b8c7d1a",
-  "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigWz3x786mulrMIi1ILcNkY2NQsivytj3Mwj1sl6pP4ccG_Y4vR5rv4UjeQlTKQ9AhIlOTUyLE-N48eDJJw0k6GWgcfgv6qQVwzWc3U5LkJcAAzo4uset5ydLFebxYyfW2EjtykvBTw6lAEuRSU92DXQUOJCB4X8o2890iij3ug94rQVi2zdtWVi-zWLE/s902/%D8%AC%D9%88%D8%A7%D9%83%D8%AA-%D8%AC%D9%84%D8%AF-2024%20(2).jpg",
-  "https://static.zara.net/assets/public/344b/2275/29f445128b3e/9fbd55cd47b8/1689697778964/1689697778964.jpg?ts=1694006977820&w=404",
+  "https://tse3.mm.bing.net/th/id/OIP.W4to1IHnKhGU1W2yAPkT-wHaKt?pid=Api&h=220&P=0",
+  "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZToVkEqlJna0206Xu8kcVtCkJ-FGteptDVGtcKU2TDVhAqva5EGpoLTGQnNKVmqIjvl3TfnQvVO6o1HpZhy1D6ZR7ys3VqkiFwkO2LPxmwuFeoFNjm-6UXacy7ktgh1kxV7loPu_85mo/s1600/Mountainskin-5XL-Men-s-Leather-Jackets-Men-Stand-Collar-Coats-Male-Motorcycle-Leather-Jacket-Casual-Slim-1.jpg",
+  "https://i.pinimg.com/originals/5c/5b/27/5c5b27a4ef184143a33b853a695fb0a4.jpg",
   "https://images.unsplash.com/photo-1520975945621-3c1b9d8f2a7c",
-  "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigWz3x786mulrMIi1ILcNkY2NQsivytj3Mwj1sl6pP4ccG_Y4vR5rv4UjeQlTKQ9AhIlOTUyLE-N48eDJJw0k6GWgcfgv6qQVwzWc3U5LkJcAAzo4uset5ydLFebxYyfW2EjtykvBTw6lAEuRSU92DXQUOJCB4X8o2890iij3ug94rQVi2zdtWVi-zWLE/s902/%D8%AC%D9%88%D8%A7%D9%83%D8%AA-%D8%AC%D9%84%D8%AF-2024%20(2).jpg",
+  "https://static.zara.net/assets/public/344b/2275/29f445128b3e/9fbd55cd47b8/1689697778964/1689697778964.jpg?ts=1694006977820&w=404",
 ];
     return Scaffold(
       appBar: AppBar(
@@ -320,10 +320,9 @@ class WishlistScreen extends StatelessWidget {
 
 List images = [
   "https://static.zara.net/assets/public/344b/2275/29f445128b3e/9fbd55cd47b8/1689697778964/1689697778964.jpg?ts=1694006977820&w=404",
-  "https://images.unsplash.com/photo-1520975685405-4d4f1c3c9f3b",
-  "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigWz3x786mulrMIi1ILcNkY2NQsivytj3Mwj1sl6pP4ccG_Y4vR5rv4UjeQlTKQ9AhIlOTUyLE-N48eDJJw0k6GWgcfgv6qQVwzWc3U5LkJcAAzo4uset5ydLFebxYyfW2EjtykvBTw6lAEuRSU92DXQUOJCB4X8o2890iij3ug94rQVi2zdtWVi-zWLE/s902/%D8%AC%D9%88%D8%A7%D9%83%D8%AA-%D8%AC%D9%84%D8%AF-2024%20(2).jpg",
-  "https://static.zara.net/assets/public/344b/2275/29f445128b3e/9fbd55cd47b8/1689697778964/1689697778964.jpg?ts=1694006977820&w=404",
- 
+  "https://tse3.mm.bing.net/th/id/OIP.W4to1IHnKhGU1W2yAPkT-wHaKt?pid=Api&h=220&P=0",
+  "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZToVkEqlJna0206Xu8kcVtCkJ-FGteptDVGtcKU2TDVhAqva5EGpoLTGQnNKVmqIjvl3TfnQvVO6o1HpZhy1D6ZR7ys3VqkiFwkO2LPxmwuFeoFNjm-6UXacy7ktgh1kxV7loPu_85mo/s1600/Mountainskin-5XL-Men-s-Leather-Jackets-Men-Stand-Collar-Coats-Male-Motorcycle-Leather-Jacket-Casual-Slim-1.jpg",
+  "https://i.pinimg.com/originals/5c/5b/27/5c5b27a4ef184143a33b853a695fb0a4.jpg",
 ];
 
     return Scaffold(
@@ -412,5 +411,8 @@ Widget _bottomNav(BuildContext context, {int currentIndex = 0}) {
     ],
   );
 }
+
+
+
 
 
